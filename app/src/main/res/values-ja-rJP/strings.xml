@@ -27,7 +27,7 @@
     <string name="ServerManager.Error.PlatformVersionNotSupported">このアプリケーションは Platform バージョン 4.3 以降のみをサポートしています</string>
     <string name="ServerManager.Alert.PlatformVersionNotSupported">ご利用のイントラネットは、このアプリケーションでサポートされていない Platform バージョンを使用しています。Platform 4.3 にアップグレードするか、アプリケーションのバージョン 2 をご利用ください。</string>
     <string name="SettingsActivity.Title.DeleteConfirmation">eXo インスタンスを削除</string>
-    <string name="SettingsActivity.Message.DeleteConfirmation">Do you really want to delete this eXo instance ?</string>
+    <string name="SettingsActivity.Message.DeleteConfirmation">この eXo インスタンスを削除してもよろしいですか？</string>
     <string name="OnBoarding.Title.Welcome">eXo へようこそ！</string>
     <string name="OnBoarding.Title.Collaboration">コラボレーション</string>
     <string name="OnBoarding.Title.Engagement">エンゲージメント</string>
@@ -52,7 +52,7 @@
     <string name="Word.Update">更新</string>
     <!-- Onboarding -->
     <string name="Onboarding.Title.Slide1">eXo の設定に\n QR コードを表示</string>
-    <string name="Onboarding.Title.slide2">Scan the QR Code that appear in\n your eXo settings</string>
+    <string name="Onboarding.Title.slide2">eXo の設定に表示される\n QR コードをスキャンしてください</string>
     <string name="Onboarding.Title.slide3">パスワードを入力してすばやくログイン</string>
     <string name="Onboarding.Button.Scan">コードをスキャン</string>
     <string name="Onboarding.Button.addURL">サーバー URL を入力</string>
