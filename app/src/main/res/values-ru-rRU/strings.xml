@@ -27,7 +27,7 @@
     <string name="ServerManager.Error.PlatformVersionNotSupported">Приложение поддерживает только Platform версии 4.3 и выше</string>
     <string name="ServerManager.Alert.PlatformVersionNotSupported">Ваш интранет использует версию Platform, которая не поддерживается этим приложением. Рекомендуем обновить Platform до версии 4.3 или использовать версию 2 приложения.</string>
     <string name="SettingsActivity.Title.DeleteConfirmation">Удалить экземпляр eXo</string>
-    <string name="SettingsActivity.Message.DeleteConfirmation">Do you really want to delete this eXo instance ?</string>
+    <string name="SettingsActivity.Message.DeleteConfirmation">Вы действительно хотите удалить этот экземпляр eXo?</string>
     <string name="OnBoarding.Title.Welcome">Добро пожаловать в eXo!</string>
     <string name="OnBoarding.Title.Collaboration">Сотрудничество</string>
     <string name="OnBoarding.Title.Engagement">Вовлеченность</string>
@@ -52,7 +52,7 @@
     <string name="Word.Update">Обновить</string>
     <!-- Onboarding -->
     <string name="Onboarding.Title.Slide1">Откройте QR-код в\n настройках eXo</string>
-    <string name="Onboarding.Title.slide2">Scan the QR Code that appear in\n your eXo settings</string>
+    <string name="Onboarding.Title.slide2">Отсканируйте QR-код, который отображается\n в настройках eXo</string>
     <string name="Onboarding.Title.slide3">Введите пароль для быстрого входа</string>
     <string name="Onboarding.Button.Scan">Сканировать код</string>
     <string name="Onboarding.Button.addURL">Ввести URL сервера</string>

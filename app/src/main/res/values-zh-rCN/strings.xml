@@ -27,7 +27,7 @@
     <string name="ServerManager.Error.PlatformVersionNotSupported">该应用程序仅支持平台版本 4.3 或更高版本</string>
     <string name="ServerManager.Alert.PlatformVersionNotSupported">您的内联网使用的平台版本不受此应用程序支持。我们建议您升级到平台 4.3 或使用应用程序版本 2。</string>
     <string name="SettingsActivity.Title.DeleteConfirmation">删除 eXo 实例</string>
-    <string name="SettingsActivity.Message.DeleteConfirmation">Do you really want to delete this eXo instance ?</string>
+    <string name="SettingsActivity.Message.DeleteConfirmation">确定要删除此 eXo 实例吗？</string>
     <string name="OnBoarding.Title.Welcome">欢迎来到 eXo！</string>
     <string name="OnBoarding.Title.Collaboration">协作</string>
     <string name="OnBoarding.Title.Engagement">参与</string>
@@ -52,7 +52,7 @@
     <string name="Word.Update">更新</string>
     <!-- Onboarding -->
     <string name="Onboarding.Title.Slide1">在您的\n eXo 设置中显示二维码</string>
-    <string name="Onboarding.Title.slide2">Scan the QR Code that appear in\n your eXo settings</string>
+    <string name="Onboarding.Title.slide2">扫描\n eXo 设置中显示的二维码</string>
     <string name="Onboarding.Title.slide3">输入密码快速登录</string>
     <string name="Onboarding.Button.Scan">扫描二维码</string>
     <string name="Onboarding.Button.addURL">输入服务器 URL</string>

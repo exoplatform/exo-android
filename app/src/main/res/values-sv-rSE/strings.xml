@@ -27,7 +27,7 @@
     <string name="ServerManager.Error.PlatformVersionNotSupported">Appen stöder endast Platform version 4.3 eller senare</string>
     <string name="ServerManager.Alert.PlatformVersionNotSupported">Ditt intranät använder en version av Platform som inte stöds av den här appen. Vi rekommenderar att du uppgraderar till Platform 4.3 eller använder version 2 av appen.</string>
     <string name="SettingsActivity.Title.DeleteConfirmation">Ta bort eXo-instans</string>
-    <string name="SettingsActivity.Message.DeleteConfirmation">Do you really want to delete this eXo instance ?</string>
+    <string name="SettingsActivity.Message.DeleteConfirmation">Vill du verkligen ta bort den här eXo-instansen?</string>
     <string name="OnBoarding.Title.Welcome">Välkommen till eXo!</string>
     <string name="OnBoarding.Title.Collaboration">Samarbete</string>
     <string name="OnBoarding.Title.Engagement">Engagemang</string>
@@ -52,7 +52,7 @@
     <string name="Word.Update">Uppdatera</string>
     <!-- Onboarding -->
     <string name="Onboarding.Title.Slide1">Visa QR-koden i dina\n eXo-inställningar</string>
-    <string name="Onboarding.Title.slide2">Scan the QR Code that appear in\n your eXo settings</string>
+    <string name="Onboarding.Title.slide2">Skanna QR-koden som visas i\n dina eXo-inställningar</string>
     <string name="Onboarding.Title.slide3">Ange lösenordet för att logga in snabbt</string>
     <string name="Onboarding.Button.Scan">Skanna kod</string>
     <string name="Onboarding.Button.addURL">Ange serverns URL</string>
