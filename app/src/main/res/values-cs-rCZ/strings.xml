@@ -27,7 +27,7 @@
     <string name="ServerManager.Error.PlatformVersionNotSupported">Aplikace podporuje pouze Platform verze 4.3 nebo novější</string>
     <string name="ServerManager.Alert.PlatformVersionNotSupported">Váš intranet používá verzi Platform, kterou tato aplikace nepodporuje. Doporučujeme aktualizovat na Platform 4.3 nebo použít verzi 2 aplikace.</string>
     <string name="SettingsActivity.Title.DeleteConfirmation">Odstranit instanci eXo</string>
-    <string name="SettingsActivity.Message.DeleteConfirmation">Do you really want to delete this eXo instance ?</string>
+    <string name="SettingsActivity.Message.DeleteConfirmation">Opravdu chcete odstranit tuto instanci eXo?</string>
     <string name="OnBoarding.Title.Welcome">Vítejte v eXo!</string>
     <string name="OnBoarding.Title.Collaboration">Spolupráce</string>
     <string name="OnBoarding.Title.Engagement">Zapojení</string>
@@ -52,7 +52,7 @@
     <string name="Word.Update">Aktualizovat</string>
     <!-- Onboarding -->
     <string name="Onboarding.Title.Slide1">Zobrazte QR kód ve svém\n nastavení eXo</string>
-    <string name="Onboarding.Title.slide2">Scan the QR Code that appear in\n your eXo settings</string>
+    <string name="Onboarding.Title.slide2">Naskenujte QR kód, který se zobrazuje\n ve vašem nastavení eXo</string>
     <string name="Onboarding.Title.slide3">Zadejte heslo pro rychlé přihlášení</string>
     <string name="Onboarding.Button.Scan">Naskenovat kód</string>
     <string name="Onboarding.Button.addURL">Zadat URL serveru</string>

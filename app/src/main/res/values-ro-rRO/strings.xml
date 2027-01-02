@@ -27,7 +27,7 @@
     <string name="ServerManager.Error.PlatformVersionNotSupported">Aplicația acceptă doar versiunea Platform 4.3 sau ulterioară</string>
     <string name="ServerManager.Alert.PlatformVersionNotSupported">Intranetul dumneavoastră folosește o versiune Platform pe care această aplicație nu o acceptă. Vă recomandăm să faceți upgrade la Platform 4.3 sau să folosiți versiunea 2 a aplicației.</string>
     <string name="SettingsActivity.Title.DeleteConfirmation">Ștergeți instanța eXo</string>
-    <string name="SettingsActivity.Message.DeleteConfirmation">Do you really want to delete this eXo instance ?</string>
+    <string name="SettingsActivity.Message.DeleteConfirmation">Sigur doriți să ștergeți această instanță eXo?</string>
     <string name="OnBoarding.Title.Welcome">Bun venit în eXo!</string>
     <string name="OnBoarding.Title.Collaboration">Colaborare</string>
     <string name="OnBoarding.Title.Engagement">Implicare</string>
@@ -52,7 +52,7 @@
     <string name="Word.Update">Actualizați</string>
     <!-- Onboarding -->
     <string name="Onboarding.Title.Slide1">Afișați codul QR din\n setările eXo</string>
-    <string name="Onboarding.Title.slide2">Scan the QR Code that appear in\n your eXo settings</string>
+    <string name="Onboarding.Title.slide2">Scanați codul QR care apare în\n setările eXo</string>
     <string name="Onboarding.Title.slide3">Introduceți parola pentru a vă conecta rapid</string>
     <string name="Onboarding.Button.Scan">Scanați codul</string>
     <string name="Onboarding.Button.addURL">Introduceți URL-ul serverului</string>
